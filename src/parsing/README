@@ -1,0 +1,38 @@
+
+
+
+
+//////////////////
+// Parsing : ORIENTATION DES TEXTURES
+// Avec gnl : obtenir lorientation et ladresse du chemin
+
+// Tu recupere chaque orinetation pour les textures (4)
+// NO ./path_to_the_north_texture
+// SO ./path_to_the_south_texture
+// WE ./path_to_the_west_texture
+// EA ./path_to_the_east_texture
+
+
+
+// tu fais appel a 4 fois pour chaque orientation
+//int init_texture(t_infos *infos, char *path, int id)
+
+// Liste des id
+// NO = 0
+// SO = 1
+//WE = 2
+//EA = 3
+
+
+
+
+/////////////////////////////
+// Parsing : COULEUR DU SOL ET PLAFOND
+
+// Tu recupere la couleur du plafond ou sol
+// F 220,100,0
+// C 225,30,0
+
+//int init_floor(t_infos *infos, unsigned char red, unsigned char green, unsigned char blue);
+//int init_ceiling(t_infos *infos, unsigned char red, unsigned char green, unsigned char blue);
+
